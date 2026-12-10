@@ -1,151 +1,130 @@
 <a id="top"></a>
+
 <div align="center">
 
-<!-- Animated Matrix header -->
-<img src="./matrix.svg" width="100%" alt="Kartik Chimmagol — Matrix digital rain header" />
+<img src="./kartik-cinematic-banner.svg" width="100%" alt="Kartik Chimmagol — Code, Create, Capture"/>
 
-<!-- Live GitHub terminal-style profile card -->
-<a href="https://github.com/kartikchimmagol-code">
-  <img src="https://github-stats-terminal-style-five.vercel.app/api/stats?username=kartikchimmagol-code&theme=hacker&headerStyle=mac" width="100%" alt="GitHub terminal profile statistics" />
-</a>
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-kartikchimmagol--code-0d1117?style=flat-square&logo=github&logoColor=00FF41&labelColor=000000)](https://github.com/kartikchimmagol-code)
-[![Repositories](https://img.shields.io/badge/Repositories-Explore-0d1117?style=flat-square&logo=git&logoColor=00FF41&labelColor=000000)](https://github.com/kartikchimmagol-code?tab=repositories)
-[![Profile Views](https://komarev.com/ghpvc/?username=kartikchimmagol-code&label=PROFILE%20SCANS&color=00FF41&style=flat-square)](https://github.com/kartikchimmagol-code)
+[![GitHub](https://img.shields.io/badge/GITHUB-kartikchimmagol--code-101b2a?style=for-the-badge&logo=github&logoColor=c2d0d7)](https://github.com/kartikchimmagol-code)
+[![Repositories](https://img.shields.io/badge/PROJECTS-Explore-101b2a?style=for-the-badge&logo=git&logoColor=8ed9df)](https://github.com/kartikchimmagol-code?tab=repositories)
 
 </div>
 
-<p align="center"><img src="./scanline.svg" width="100%" alt="Animated green scanline" /></p>
+---
 
-### ⚡ About Me // System Profile
+## 01 / PROFILE
 
-<p align="center"><img src="./dossier.svg" width="100%" alt="Kartik's animated system dossier" /></p>
+**Computer Science & AI/ML student. Developer. Visual storyteller.**
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🎓 Academic Node</h4>
-      <strong>B.E. — Computer Science & Engineering (AI & ML)</strong><br />
-      <em>Vidyavardhaka College of Engineering (VVCE), Mysuru</em>
-      <p>Exploring programming, artificial intelligence, machine learning and practical software development.</p>
-      <code>CSE (AI & ML)</code> &bull; <code>VVCE</code> &bull; <code>Mysuru, India</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎬 Creative Identity</h4>
-      <p>Alongside technology, I enjoy photography, videography and cinematography — learning to tell stories through framing, light and perspective.</p>
-      <code>Photography</code> &bull; <code>Videography</code> &bull; <code>Visual Storytelling</code>
-    </td>
-  </tr>
-</table>
+I'm Kartik Chimmagol, a B.E. student specializing in Computer Science and Engineering (AI & ML) at Vidyavardhaka College of Engineering, Mysuru.
 
-<p align="center"><img src="./scanline.svg" width="100%" alt="Animated green scanline" /></p>
+I enjoy learning how technology works, building practical software projects, and exploring intelligent applications. Outside the terminal, I enjoy photography and cinematography — especially the craft of composition, light, and visual storytelling.
 
-### 🎯 Active Learning // Current Trajectories
+```python
+class Kartik:
+    name = "Kartik Chimmagol"
+    education = "B.E. — CSE (AI & ML)"
+    college = "VVCE, Mysuru"
 
-<p align="center"><img src="./circuit.svg" width="100%" alt="Animated learning trajectories circuit board" /></p>
+    interests = [
+        "Software Development",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Photography",
+        "Cinematography",
+    ]
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🧠 01 // AI & Machine Learning</h4>
-      <p>Building foundations in machine learning, intelligent applications and practical AI workflows.</p>
-      <code>Python</code> &bull; <code>Scikit-learn</code> &bull; <code>Jupyter</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>💻 02 // Software Development</h4>
-      <p>Practising programming, web development, debugging and building useful applications.</p>
-      <code>C</code> &bull; <code>Python</code> &bull; <code>Java</code> &bull; <code>Git</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📊 03 // Data & Analytics</h4>
-      <p>Working with data processing, analysis and visualization tools.</p>
-      <code>Pandas</code> &bull; <code>NumPy</code> &bull; <code>Matplotlib</code> &bull; <code>Power BI</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📷 04 // Photography & Cinematography</h4>
-      <p>Exploring composition, camera techniques, video editing and visual storytelling.</p>
-      <code>Photography</code> &bull; <code>Premiere Pro</code> &bull; <code>After Effects</code>
-    </td>
-  </tr>
-</table>
+    motto = "Code with purpose. Frame with intent."
+```
 
-<p align="center"><img src="./scanline.svg" width="100%" alt="Animated green scanline" /></p>
+---
 
-### 🚀 Selected Work // Project Log
+## 02 / ENGINEERING TOOLKIT
 
-<table width="100%">
-  <tr>
-    <td width="100%" valign="top">
-      <h3>🤖 <a href="https://github.com/Madhukumar511/Agentic-Helper">Agentic Helper</a></h3>
-      <p><strong>Agentic AI · Learning Assistance · Workflow Automation</strong></p>
-      <p>Collaborated on an agentic helper project designed to assist learners with course-related tasks and automate parts of project workflows.</p>
-      <code>AI Agents</code> &bull; <code>Automation</code> &bull; <code>Learning Workflows</code>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,java,html,css,js,git,github,vscode,mysql&theme=dark" alt="Programming and development tools"/>
+</p>
 
-<p align="center">More experiments and projects are in progress.</p>
-<p align="center"><a href="https://github.com/kartikchimmagol-code?tab=repositories"><strong>[ ACCESS ALL REPOSITORIES ↗ ]</strong></a></p>
+**Data and AI:** Pandas · NumPy · Matplotlib · Scikit-learn · Jupyter Notebook · Power BI · Tableau
 
-<p align="center"><img src="./scanline.svg" width="100%" alt="Animated green scanline" /></p>
+**Creative interest:** Photography · Videography · Cinematography
 
-### 🛠️ Tech Arsenal
+---
 
-<p align="center"><img src="./orbit.svg" width="100%" alt="Animated technology orbit" /></p>
+## 03 / PROJECT LOG
+
+### Agentic Helper
+**Agentic AI · Learning Assistance · Workflow Automation**
+
+Collaborated on an agentic helper project designed to assist learners with course-related tasks and automate parts of project workflows.
+
+[View the repository ↗](https://github.com/Madhukumar511/Agentic-Helper)
+
+<p align="center">
+  <a href="https://github.com/kartikchimmagol-code?tab=repositories">
+    <img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-101b2a?style=for-the-badge&logo=github&logoColor=8ed9df" alt="View all repositories"/>
+  </a>
+</p>
+
+---
+
+## 04 / BEYOND THE TERMINAL
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,java,html,css,js,git,github,vscode,mysql&theme=dark" alt="Programming and development tools" />
-  <br /><br />
-  <sub>Also exploring: Pandas · NumPy · Matplotlib · Jupyter · Power BI · Tableau · Premiere Pro · After Effects · Canva</sub>
+
+### PHOTOGRAPHY · CINEMATOGRAPHY · VISUAL STORYTELLING
+
+I enjoy observing light, exploring perspectives, and capturing the details that make a frame memorable.
+
+**A technical mindset behind the process. A creative eye behind the frame.**
+
 </div>
 
-<p align="center"><img src="./scanline.svg" width="100%" alt="Animated green scanline" /></p>
+---
 
-### 📸 Beyond the Terminal // Creative Frame
+## 05 / GITHUB TELEMETRY
 
 <div align="center">
-  <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1200" width="100%" alt="Camera and photography equipment" />
-  <h3>CODE THE LOGIC. FRAME THE STORY.</h3>
-  <sub>Photography &bull; Videography &bull; Cinematography</sub>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kartikchimmagol-code&show_icons=true&hide_border=true&bg_color=0b111a&title_color=8ed9df&icon_color=d89b61&text_color=c2d0d7" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartikchimmagol-code&layout=compact&hide_border=true&bg_color=0b111a&title_color=8ed9df&text_color=c2d0d7" alt="Most used languages"/>
+
+<br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=kartikchimmagol-code&hide_border=true&background=0b111a&ring=8ed9df&fire=d89b61&currStreakLabel=8ed9df&sideLabels=c2d0d7&currStreakNum=ffffff&sideNums=ffffff&dates=8096a4" alt="GitHub contribution streak"/>
+
 </div>
 
-<p align="center"><img src="./scanline.svg" width="100%" alt="Animated green scanline" /></p>
+---
 
-### 📊 Telemetry // GitHub Activity
+## 06 / CURRENT FOCUS
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kartikchimmagol-code&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00FF41&icon_color=00FF41" width="49%" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartikchimmagol-code&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00FF41" width="49%" alt="Top languages" />
-</div>
+- Strengthening programming and problem-solving fundamentals.
+- Learning and building with AI and machine learning.
+- Developing practical software and automation projects.
+- Exploring data analysis and visualization.
+- Improving my understanding of photography, composition, and visual storytelling.
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kartikchimmagol-code&background=0d1117&border=00FF41&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&sideLabels=8b949e&currStreakLabel=00FF41&dates=8b949e" width="80%" alt="GitHub contribution streak" />
-</div>
+---
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center"><img src="./telemetry.svg" width="100%" alt="Animated profile telemetry" /></td>
-    <td width="50%" align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=kartikchimmagol-code&custom_title=ACTIVITY%20FREQUENCY&bg_color=0d1117&color=00ff41&line=00ff41&point=00ff41&area=true&hide_border=true" width="100%" alt="GitHub activity graph" /></td>
-  </tr>
-</table>
-
-<p align="center"><img src="./scanline.svg" width="100%" alt="Animated green scanline" /></p>
-
-### 📡 System Uplink // Connect
-
-<p align="center"><img src="./uplink.svg" width="100%" alt="Animated system uplink" /></p>
+## 07 / CONNECT
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE_MY_WORK-0d1117?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/kartikchimmagol-code)
-[![Repositories](https://img.shields.io/badge/PROJECTS-REPOSITORIES-0d1117?style=for-the-badge&logo=git&logoColor=00FF41)](https://github.com/kartikchimmagol-code?tab=repositories)
+**Interested in technology, creative projects, or collaboration?**
 
-**Open to learning, building and collaborating.**
+[![GitHub](https://img.shields.io/badge/GITHUB-Connect-101b2a?style=for-the-badge&logo=github&logoColor=c2d0d7)](https://github.com/kartikchimmagol-code)
+[![Repositories](https://img.shields.io/badge/PROJECTS-Explore-101b2a?style=for-the-badge&logo=git&logoColor=8ed9df)](https://github.com/kartikchimmagol-code?tab=repositories)
 
-<sub>⚡ KARTIK CHIMMAGOL &bull; CSE (AI & ML) @ VVCE &bull; CODE / CREATE / CAPTURE ⚡</sub>
+<br/>
 
-<a href="#top">[ BACK TO TOP ↑ ]</a>
+*“Code with purpose. Frame with intent.”*
+
+<sub>KARTIK CHIMMAGOL · CSE (AI & ML) @ VVCE · MYSURU, INDIA</sub>
+
+<br/>
+
+<a href="#top">BACK TO TOP ↑</a>
 
 </div>
