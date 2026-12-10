@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="160" viewBox="0 0 1100 160">
+<defs><linearGradient id="g"><stop stop-color="#e2a46d"/><stop offset="1" stop-color="#70c6c7"/></linearGradient></defs>
+<rect x="1" y="1" width="1098" height="158" rx="12" fill="#0b1420" stroke="#405b6b"/>
+<text x="30" y="37" fill="#83b9bd" font-family="monospace" font-size="12" letter-spacing="3">COMMUNICATION CHANNEL / OPEN</text>
+<text x="30" y="88" fill="#edf2ef" font-family="Arial,sans-serif" font-size="29" font-weight="bold">Have an idea worth building?</text>
+<text x="30" y="119" fill="#91aab4" font-family="monospace" font-size="13">LET'S CONNECT · LEARN · COLLABORATE</text>
+<g transform="translate(950 80)" fill="none" stroke="url(#g)" stroke-width="2">
+ <circle r="42" stroke-opacity=".4"/><circle r="30" stroke-dasharray="4 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/></circle>
+ <circle r="8" fill="#70c6c7" stroke="none"><animate attributeName="r" values="6;10;6" dur="2s" repeatCount="indefinite"/></circle>
+ <path d="M-60 0H-43M43 0H60M0-60V-43M0 43V60"/>
+</g>
+<path d="M30 140H1070" stroke="#263e4d"/><path d="M30 140H30" stroke="url(#g)" stroke-width="2"><animate attributeName="d" values="M30 140H30;M30 140H1070;M30 140H30" dur="8s" repeatCount="indefinite"/></path>
+</svg>
