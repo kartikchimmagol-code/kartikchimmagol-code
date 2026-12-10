@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="220" viewBox="0 0 1100 220">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#09121d"/><stop offset="1" stop-color="#152637"/></linearGradient><linearGradient id="l"><stop stop-color="#e4a66f"/><stop offset="1" stop-color="#70c6c5"/></linearGradient></defs>
+<rect x="1" y="1" width="1098" height="218" rx="12" fill="url(#b)" stroke="#426071"/>
+<text x="28" y="29" fill="#8cbec1" font-family="monospace" font-size="12" letter-spacing="3">SUBJECT DOSSIER / KARTIK CHIMMAGOL</text>
+<circle cx="1050" cy="23" r="4" fill="#70c6c5"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M20 44H1080" stroke="#54717f" stroke-opacity=".5"/>
+<g font-family="monospace">
+<text x="30" y="82" fill="#8ca6b0" font-size="11">DISCIPLINE</text><text x="30" y="109" fill="#edf2ef" font-size="19">CSE / AI &amp; ML</text>
+<text x="390" y="82" fill="#8ca6b0" font-size="11">ACADEMIC BASE</text><text x="390" y="109" fill="#edf2ef" font-size="19">VVCE / MYSURU</text>
+<text x="750" y="82" fill="#8ca6b0" font-size="11">CREATIVE INTEREST</text><text x="750" y="109" fill="#edf2ef" font-size="19">PHOTOGRAPHY</text>
+<text x="30" y="153" fill="#8ca6b0" font-size="11">OPERATING PRINCIPLE</text><text x="30" y="182" fill="#d6e5e6" font-size="17">Build useful things. Notice the details. Keep learning.</text>
+</g>
+<rect x="30" y="199" width="1040" height="3" rx="1.5" fill="#263b49"/>
+<rect x="30" y="199" width="240" height="3" rx="1.5" fill="url(#l)"><animate attributeName="width" values="180;780;360;180" dur="10s" repeatCount="indefinite"/></rect>
+</svg>

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">Kartik Chimmagol — Code, Create, Capture</title>
+<desc id="desc">A cinematic animated camera-lens scene with moving film frames, a traveling focus reticle, rotating aperture blades and parallax layers.</desc>
+<defs>
+ <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050912"/><stop offset=".48" stop-color="#102131"/><stop offset="1" stop-color="#03070d"/></linearGradient>
+ <radialGradient id="atmo" cx="74%" cy="46%" r="55%"><stop stop-color="#4b9da4" stop-opacity=".25"/><stop offset=".6" stop-color="#1b5365" stop-opacity=".12"/><stop offset="1" stop-color="#07101a" stop-opacity="0"/></radialGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dce5e5"/><stop offset=".18" stop-color="#536d7c"/><stop offset=".45" stop-color="#111d2b"/><stop offset=".7" stop-color="#9fb3bc"/><stop offset="1" stop-color="#263b4a"/></linearGradient>
+ <radialGradient id="glass" cx=".35" cy=".28"><stop stop-color="#b6e1d8" stop-opacity=".85"/><stop offset=".18" stop-color="#47788a"/><stop offset=".5" stop-color="#102638"/><stop offset="1" stop-color="#03070d"/></radialGradient>
+ <linearGradient id="amber"><stop stop-color="#e4a66f"/><stop offset="1" stop-color="#76c6c5"/></linearGradient>
+ <linearGradient id="film"><stop stop-color="#e5aa75" stop-opacity="0"/><stop offset=".5" stop-color="#e5aa75" stop-opacity=".9"/><stop offset="1" stop-color="#e5aa75" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#b8d2dc" stroke-opacity=".045"/></pattern>
+ <pattern id="perfs" width="42" height="24" patternUnits="userSpaceOnUse"><rect x="7" y="5" width="15" height="14" rx="3" fill="#d3e0df" opacity=".75"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="25"/></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="17" flood-color="#000" flood-opacity=".65"/></filter>
+ <clipPath id="lensClip"><circle cx="880" cy="257" r="121"/></clipPath>
+ <clipPath id="frameClip"><rect x="0" y="0" width="1200" height="560"/></clipPath>
+</defs>
+<g clip-path="url(#frameClip)">
+ <rect width="1200" height="560" fill="url(#night)"/>
+ <rect width="1200" height="560" fill="url(#grid)"/>
+ <ellipse cx="880" cy="270" rx="390" ry="310" fill="url(#atmo)" filter="url(#blur)"/>
+ <!-- slow parallax horizon -->
+ <g opacity=".36">
+  <path d="M0 390L120 358 225 380 355 342 470 378 600 350 720 382 845 344 970 380 1080 350 1200 374V560H0Z" fill="#0b1a27">
+   <animateTransform attributeName="transform" type="translate" values="0 0;-18 0;0 0" dur="18s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 415Q250 385 500 418T1000 408T1200 414" fill="none" stroke="#8db5bb" stroke-opacity=".22"/>
+ </g>
+ <!-- cinematic exposure sweep -->
+ <g opacity=".48">
+  <path d="M-280 0L-90 0 180 560H-10Z" fill="#d59b70" opacity=".08">
+   <animateTransform attributeName="transform" type="translate" values="-350 0;1500 0;-350 0" dur="19s" repeatCount="indefinite"/>
+  </path>
+ </g>
+ <!-- frame corners / HUD -->
+ <g fill="none" stroke="#91abb7" stroke-opacity=".48" stroke-width="1.3">
+  <path d="M34 34h48M34 34v48M1166 34h-48M1166 34v48M34 526h48M34 526v-48M1166 526h-48M1166 526v-48"/>
+  <path d="M34 112H1166M34 470H1166" stroke-opacity=".14"/>
+ </g>
+ <!-- identity -->
+ <text x="78" y="78" fill="#8cbec1" font-family="monospace" font-size="12" letter-spacing="4">PERSONAL PORTFOLIO / MYSURU, INDIA</text>
+ <text x="74" y="190" fill="#f0f1ed" font-family="Arial,Helvetica,sans-serif" font-size="66" font-weight="700" letter-spacing="1">KARTIK</text>
+ <text x="74" y="264" fill="#e4a66f" font-family="Arial,Helvetica,sans-serif" font-size="66" font-weight="700" letter-spacing="1">CHIMMAGOL</text>
+ <path d="M78 292h64" stroke="#e4a66f" stroke-width="3"/>
+ <text x="78" y="333" fill="#d6e1e2" font-family="monospace" font-size="17" letter-spacing="4">CODE / CREATE / CAPTURE</text>
+ <text x="78" y="376" fill="#91a8b3" font-family="Arial,Helvetica,sans-serif" font-size="15">CSE · AI &amp; ML  /  SOFTWARE  /  VISUAL STORYTELLING</text>
+ <text x="78" y="416" fill="#c0d0d3" font-family="monospace" font-size="11" letter-spacing="2">BUILD WITH INTENT.</text>
+ <text x="260" y="416" fill="#e4a66f" font-family="monospace" font-size="11" letter-spacing="2">FRAME WITH PURPOSE.</text>
+ <!-- circuit traces -->
+ <g fill="none" stroke="#6fc1c3" stroke-opacity=".48" stroke-width="1.4">
+  <path d="M645 102h96V76h58M636 128h65v-14h72M650 398h88v24h72M1010 130h86v-24h40M1015 393h82v25h40"/>
+ </g>
+ <g fill="#e4a66f"><circle cx="799" cy="76" r="3"/><circle cx="773" cy="114" r="3"/><circle cx="810" cy="422" r="3"/><circle cx="1142" cy="106" r="3"/><circle cx="1137" cy="418" r="3"/></g>
+ <!-- camera assembly subtly floats -->
+ <g filter="url(#shadow)">
+  <g>
+   <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="7s" repeatCount="indefinite"/>
+   <path d="M757 153l36-34h112l34 34h54q30 0 30 30v160q0 30-30 30H700q-30 0-30-30V183q0-30 30-30z" fill="#08111b" stroke="#748e9a" stroke-opacity=".8" stroke-width="2"/>
+   <path d="M794 119l18-23h70l20 23" fill="#192b39" stroke="#91a7af" stroke-opacity=".7"/>
+   <rect x="699" y="170" width="290" height="9" rx="4" fill="#263e4d"/>
+   <circle cx="949" cy="155" r="5" fill="#e4a66f"/><circle cx="967" cy="155" r="5" fill="#70c6c5"/>
+   <text x="858" y="144" text-anchor="middle" fill="#a9bec6" font-family="monospace" font-size="9" letter-spacing="2">OPTICAL / 01</text>
+  </g>
+  <!-- lens barrel and concentric rings -->
+  <circle cx="880" cy="257" r="151" fill="#050a11" stroke="#829aa5" stroke-width="2"/>
+  <circle cx="880" cy="257" r="140" fill="url(#metal)" stroke="#243b4a" stroke-width="5"/>
+  <circle cx="880" cy="257" r="128" fill="#0a1420" stroke="#c3d0d2" stroke-opacity=".65" stroke-width="2"/>
+  <circle cx="880" cy="257" r="117" fill="url(#glass)" stroke="#496879" stroke-width="7"/>
+  <circle cx="880" cy="257" r="151" fill="none" stroke="url(#amber)" stroke-width="2" stroke-dasharray="68 18 12 18">
+   <animateTransform attributeName="transform" type="rotate" from="0 880 257" to="360 880 257" dur="48s" repeatCount="indefinite"/>
+  </circle>
+  <g clip-path="url(#lensClip)">
+   <path d="M750 202Q820 122 928 166Q1002 196 1012 265Q935 224 888 246Q812 276 750 202Z" fill="#e0f3e9" opacity=".14"/>
+   <path d="M748 302Q842 239 1004 320Q917 387 791 357Z" fill="#62bec2" opacity=".12"/>
+   <!-- Iris blades cycle open/closed -->
+   <g transform="translate(880 257)">
+    <g fill="#102b3b" stroke="#a7ceca" stroke-opacity=".8" stroke-width="1.5">
+     <path d="M0-77L36-45L49-4L22 38L-18 46L-49 8L-36-40Z"/>
+     <path d="M0-77L36-45L49-4L22 38L-18 46L-49 8L-36-40Z" transform="rotate(60)"/>
+     <path d="M0-77L36-45L49-4L22 38L-18 46L-49 8L-36-40Z" transform="rotate(120)"/>
+     <path d="M0-77L36-45L49-4L22 38L-18 46L-49 8L-36-40Z" transform="rotate(180)"/>
+     <path d="M0-77L36-45L49-4L22 38L-18 46L-49 8L-36-40Z" transform="rotate(240)"/>
+     <path d="M0-77L36-45L49-4L22 38L-18 46L-49 8L-36-40Z" transform="rotate(300)"/>
+    </g>
+    <circle r="31" fill="#03080e" stroke="#a7d5d2" stroke-width="2"/>
+    <circle r="13" fill="#2a6474"/><circle r="5" fill="#e7f4ed"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="60 0 0" dur="24s" repeatCount="indefinite"/>
+   </g>
+  </g>
+  <!-- focus ring breathes like a lens focus pull -->
+  <circle cx="880" cy="257" r="166" fill="none" stroke="#e4a66f" stroke-opacity=".55" stroke-width="1.2" stroke-dasharray="2 8">
+   <animate attributeName="r" values="160;174;160" dur="6s" repeatCount="indefinite"/>
+   <animate attributeName="stroke-opacity" values=".25;.75;.25" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <!-- autofocus reticle moves between focus points -->
+  <g fill="none" stroke="#e4a66f" stroke-width="2">
+   <path d="M-15 -15h11v11M15 -15H4v11M-15 15h11V4M15 15H4V4">
+    <animateTransform attributeName="transform" type="translate" values="830 225;930 280;880 300;830 225" dur="12s" repeatCount="indefinite"/>
+   </path>
+  </g>
+ </g>
+ <!-- bottom film strip scrolls through frame windows -->
+ <g transform="translate(0 486)">
+  <rect x="74" y="0" width="1052" height="34" rx="5" fill="#09131e" stroke="#516b79" stroke-opacity=".65"/>
+  <rect x="80" y="4" width="1040" height="26" fill="url(#perfs)" opacity=".5"/>
+  <g>
+   <animateTransform attributeName="transform" type="translate" values="0 0;-42 0;0 0" dur="8s" repeatCount="indefinite"/>
+   <g fill="none" stroke="#7dbfc0" stroke-opacity=".7">
+    <rect x="116" y="8" width="58" height="18" rx="2"/><rect x="200" y="8" width="58" height="18" rx="2"/>
+    <rect x="284" y="8" width="58" height="18" rx="2"/><rect x="368" y="8" width="58" height="18" rx="2"/>
+    <rect x="452" y="8" width="58" height="18" rx="2"/><rect x="536" y="8" width="58" height="18" rx="2"/>
+    <rect x="620" y="8" width="58" height="18" rx="2"/><rect x="704" y="8" width="58" height="18" rx="2"/>
+    <rect x="788" y="8" width="58" height="18" rx="2"/><rect x="872" y="8" width="58" height="18" rx="2"/>
+    <rect x="956" y="8" width="58" height="18" rx="2"/>
+   </g>
+  </g>
+  <rect x="572" y="0" width="56" height="34" fill="#e4a66f" opacity=".08"/>
+  <path d="M600 0v34" stroke="#e4a66f" stroke-width="2"/>
+ </g>
+ <text x="600" y="548" text-anchor="middle" fill="#78909d" font-family="monospace" font-size="9" letter-spacing="3">FOCUS / MOTION / PERSPECTIVE</text>
+</g>
+</svg>

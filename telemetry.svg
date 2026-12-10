@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230">
+<rect x="1" y="1" width="518" height="228" rx="12" fill="#0b1420" stroke="#405b6b"/>
+<text x="22" y="30" fill="#8cbec1" font-family="monospace" font-size="12" letter-spacing="2">ACTIVITY / SIGNAL MONITOR</text>
+<g stroke="#36505f" stroke-opacity=".5"><path d="M22 60H498M22 100H498M22 140H498M22 180H498"/></g>
+<g fill="#8da6b1" font-family="monospace" font-size="10"><text x="22" y="52">BUILD</text><text x="22" y="92">LEARN</text><text x="22" y="132">CREATE</text><text x="22" y="172">EXPLORE</text></g>
+<g fill="none" stroke-width="4" stroke-linecap="round">
+<path d="M105 48H470M105 88H470M105 128H470M105 168H470" stroke="#1d3442"/>
+<path d="M105 48H260" stroke="#e4a66f"><animate attributeName="stroke-dasharray" values="0 365;155 210;155 210;0 365" dur="7s" repeatCount="indefinite"/></path>
+<path d="M105 88H330" stroke="#70c6c5"><animate attributeName="stroke-dasharray" values="0 365;225 140;225 140;0 365" dur="8s" repeatCount="indefinite"/></path>
+<path d="M105 128H400" stroke="#86aebc"><animate attributeName="stroke-dasharray" values="0 365;295 70;295 70;0 365" dur="9s" repeatCount="indefinite"/></path>
+<path d="M105 168H300" stroke="#c38e6a"><animate attributeName="stroke-dasharray" values="0 365;195 170;195 170;0 365" dur="7.5s" repeatCount="indefinite"/></path>
+</g>
+<text x="22" y="210" fill="#627d8b" font-family="monospace" font-size="10">DECORATIVE VISUAL / LIVE METRICS IN GITHUB WIDGETS</text>
+</svg>
